@@ -42,7 +42,7 @@ st.markdown("""
 @st.cache_data
 def load_model():
     try:
-        model = joblib.load(r'..\models\logistic_regression_smote.pkl')
+        model = joblib.load(r'models/logistic_regression_smote.pkl')
         return model
     except:
         st.error("Model not found! Please ensure the model file is in the models directory.")
